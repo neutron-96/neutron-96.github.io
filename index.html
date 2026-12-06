@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miracle Victory Ajoku · Chemical Engineer</title>
-<meta name="description" content="Miracle Victory Ajoku, chemical engineer modelling CO₂ separation, from membrane transport physics to plant-scale techno-economics.">
+<meta name="description" content="Miracle Victory Ajoku, chemical engineer working on low-carbon processes: carbon capture, waste-to-fuel conversion and emissions analysis, from physics-based models to plant-scale techno-economics.">
 <meta property="og:title" content="Miracle Victory Ajoku · Chemical Engineer">
-<meta property="og:description" content="Membrane-based CO₂ capture, process modelling, techno-economics and machine learning.">
+<meta property="og:description" content="Carbon capture, circular economy, process modelling, techno-economics and machine learning for the energy transition.">
 <meta property="og:image" content="assets/img/hero.webp">
 <meta name="theme-color" content="#0A1828">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230A1828'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%232DD4BF'>MA</text></svg>">
@@ -125,6 +125,9 @@ section.block{padding-bottom:72px}
 .statement h2{font-size:clamp(1.7rem,3vw,2.3rem)}
 .statement p+p{margin-top:16px}
 @media (max-width:860px){.statement{grid-template-columns:1fr;gap:20px}}
+.rq{list-style:none;display:grid;gap:12px;margin:12px 0 0}
+.rq li{padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:0 12px 12px 0;font-size:.97rem;color:#C9D6E2}
+.rq b{color:var(--teal);font-family:var(--display)}
 .open-to{margin-top:26px;padding:18px 20px;border-left:3px solid var(--amber);background:rgba(245,165,36,.07);border-radius:0 12px 12px 0}
 .open-to b{color:var(--amber);font-family:var(--display)}
 .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
@@ -325,9 +328,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="wrap">
       <div>
         <p class="hello">Hello, I’m</p>
-        <h1>Miracle Victory Ajoku<span class="sub">Chemical engineer modelling CO₂ separation, from membrane transport physics to plant-scale techno-economics.</span></h1>
-        <p class="role" aria-live="polite"><span id="roleText">Membrane CO₂ capture researcher</span><span class="caret"></span></p>
-        <p class="lede">I build physics-based models of gas separation, validate them against pilot data, and use techno-economics and machine learning to test whether common design shortcuts actually hold.</p>
+        <h1>Miracle Victory Ajoku<span class="sub">Chemical engineer combining process modelling, techno-economics and machine learning for cleaner energy and industry.</span></h1>
+        <p class="role" aria-live="polite"><span id="roleText">Process modeller</span><span class="caret"></span></p>
+        <p class="lede">I build physics-based process models, validate them against pilot and experimental data, and use techno-economics and machine learning to find which low-carbon options actually pay off, for industry and for the communities around it.</p>
         <div class="cta-row">
           <a class="btn btn-primary" href="#research" data-link>Explore my research</a>
           <a class="btn btn-ghost" href="cv.pdf" target="_blank" rel="noopener">
@@ -353,13 +356,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
     <div class="statement">
       <div>
-        <span class="crumb">Research statement</span>
-        <h2>When do the shortcuts used to design carbon capture systems break down, and what does it cost?</h2>
+        <span class="crumb">Research interests</span>
+        <h2>Engineering low-carbon processes that hold up in practice</h2>
+        <p class="lede" style="margin-top:16px">I build physics-based process models, check them against pilot and experimental data, and use techno-economics and machine learning to judge which options are worth deploying.</p>
       </div>
       <div>
-        <p class="lede">My work spans scales: from dual-mode sorption in glassy-polymer hollow fibres, to rate-based amine absorption validated against the Kaiserslautern pilot plant, to the cost of capture for natural gas, coal and cement flue gases.</p>
-        <p class="muted">I have shown that sizing membranes with pure-gas permeability data undersizes modules by up to 9.6%, and that membrane pre-concentration ahead of MEA absorption raises capture cost even with a free membrane. I combine this with machine learning and data analysis, and I make all my code and data openly available.</p>
-        <div class="open-to"><b>Open to</b> fully funded MSc or PhD programmes in carbon capture, membrane technology, process systems engineering and the energy transition, and to engineering roles in these areas.</div>
+        <p class="muted">Questions that drive my work:</p>
+        <ul class="rq">
+          <li><b>Carbon capture.</b> When do common design shortcuts for membrane and amine capture break down, and what does that cost?</li>
+          <li><b>Circular economy.</b> How can waste plastics and biomass be turned into fuels and products with simple, low-cost plants?</li>
+          <li><b>Emissions and justice.</b> How can emissions data direct mitigation to the communities that need it most?</li>
+          <li><b>Data-driven engineering.</b> Where does machine learning add real value over simpler models in energy systems?</li>
+        </ul>
+        <div class="open-to"><b>Open to</b> fully funded MSc and PhD programmes and engineering roles in chemical and process engineering, the energy transition and environmental sustainability.</div>
         <div class="badges">
           <span class="badge"><i></i>Peer reviewer, Petroleum Science</span>
           <span class="badge am"><i></i>PTDF Merit Scholar</span>
@@ -380,8 +389,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="page" id="page-research">
   <div class="page-head"><div class="wrap">
     <span class="crumb">Research</span>
-    <h2>Modelling CO₂ separation across scales</h2>
-    <p class="lede">Membrane-based CO₂ capture is my lead interest. Around it sit amine absorption, hybrid process design, machine learning for energy systems, and environmental data science.</p>
+    <h2>Research themes</h2>
+    <p class="lede">My research sits in three areas: carbon capture for power and industry, waste valorisation and the circular economy, and emissions and environmental justice. Process simulation, techno-economics and machine learning run through all three.</p>
   </div></div>
   <div class="wrap"><section class="block" id="themes"></section></div>
 </div>
@@ -391,7 +400,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="page-head"><div class="wrap">
     <span class="crumb">Publications</span>
     <h2>Papers, preprints and manuscripts</h2>
-    <p class="lede">Eight works across carbon capture, membranes, energy forecasting, environmental justice and AI. My name is in bold.</p>
+    <p class="lede">Eight works across carbon capture, waste-to-fuel conversion, environmental justice, energy forecasting and AI. My name is in bold.</p>
   </div></div>
   <div class="wrap"><section class="block">
     <div class="filters" role="group" aria-label="Filter publications">
@@ -495,7 +504,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div></div>
   <div class="wrap"><section class="block contact">
     <div>
-      <p class="lede">I welcome conversations about graduate research in membrane-based CO₂ capture and process systems engineering, collaborations, and engineering roles.</p>
+      <p class="lede">I welcome conversations about graduate research in decarbonisation, circular economy and process systems engineering, collaborations, and engineering roles.</p>
       <div class="mail">
         <span>miracleajoku96@gmail.com</span>
         <button class="btn btn-ghost" id="copyMail">Copy email</button>
@@ -509,7 +518,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 </main>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> Miracle Victory Ajoku</span><span>Chemical Engineering · Carbon Capture · Process Modelling</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> Miracle Victory Ajoku</span><span>Chemical Engineering · Decarbonisation · Circular Economy · Process Modelling</span></div></footer>
 
 <dialog id="modal"><button class="close" aria-label="Close">×</button><div class="modal" id="modalBody"></div></dialog>
 <dialog id="lightbox"><button class="close" aria-label="Close">×</button><div class="lb"><img id="lbImg" alt=""><p id="lbCap"></p></div></dialog>
@@ -548,7 +557,7 @@ const PUBS = [
 const STAT = {pubd:'Published',pre:'Preprint',rev:'Under review'};
 
 const THEMES = [
-  {lead:true,img:'banner-membrane',title:'Membrane-based CO₂ capture',short:'A correctability map showing when pure-gas data can size mixed-gas Matrimid hollow-fibre modules.',
+  {img:'banner-membrane',title:'Membrane-based CO₂ capture',short:'A correctability map showing when pure-gas data can size mixed-gas Matrimid hollow-fibre modules.',
    text:'Glassy polymers such as Matrimid 5218 are attractive for CO₂/N₂ separation, but their permeability depends on pressure and composition through dual-mode sorption. I embedded an exact partial-immobilisation flux with competitive sorption into a mass-balance-verified, counter-current hollow-fibre model, calibrated against independent literature data.',
    find:'<b>Key finding.</b> Designing with pure-gas data at 1 bar overestimates CO₂ recovery by 2.5 to 3.5 points and undersizes modules by 5.6 to 9.6%. My correctability map shows which industrial sources (NGCC, coal, cement) can be fixed by routine testing and which need true mixed-gas characterisation.',
    figs:[['fig-correctability-map','Correctability map: structural regime where no pure-gas test pressure corrects the design'],['fig-correcting-pressure','Correcting measurement pressure versus feed CO₂ partial pressure']],
@@ -571,7 +580,7 @@ const THEMES = [
    find:'<b>Key finding.</b> A justice-aware inspection strategy captured 30.9% of population-weighted vulnerability benefit at a 5% inspection budget, compared with 1.3% for an emissions-only strategy.',
    figs:[['fig-methane-region','Study region: methane sources classified by persistence'],['fig-methane-pareto','Mitigation strategies compared on a Pareto frontier']],
    links:[['Code and data','https://doi.org/10.5281/zenodo.22739020']]},
-  {img:'banner-waste',title:'Waste-to-energy: plastic pyrolysis',
+  {img:'banner-waste',title:'Waste-to-energy: plastic pyrolysis',short:'A pilot-scale reactor built from local materials that turns plastic waste into fuel oil.',
    text:'I led the design and construction of a 35 kg per batch semi-batch pyrolysis plant from locally sourced materials, converting street-collected polystyrene and LDPE waste into fuel oil and characterising the products against ASTM standards.',
    find:'<b>Key finding.</b> Polystyrene gave 72 wt% oil with no solid residue, and both oils met the ASTM D975 viscosity range.',
    figs:[['fig-pyrolysis-schematic','Process schematic of the semi-batch pyrolysis plant'],['fig-reactor-photo','The fabricated reactor body']],
@@ -674,7 +683,7 @@ const linkChips = l=>l.map(([n,u])=>`<a class="chip" href="${u}" target="_blank"
 $('#heroSocials').innerHTML = PROFILES.map(p=>`<a href="${p.u}" ${p.k!=='mail'?'target="_blank" rel="noopener"':''} aria-label="${p.n}" title="${p.n}">${I[p.k]}</a>`).join('');
 $('#profileList').innerHTML = PROFILES.map(p=>`<a href="${p.u}" ${p.k!=='mail'?'target="_blank" rel="noopener"':''}>${I[p.k]}<span><b>${p.n}</b><small>${p.d}</small></span></a>`).join('');
 
-$('#featured').innerHTML = [0,1,4].map(i=>{const t=THEMES[i];return `<article class="feat" tabindex="0" data-go="research"><img src="assets/img/${t.img}.webp" alt="" loading="lazy"><div class="in"><span class="kicker">${i===0?'Lead research':'Research'}</span><h3>${t.title}</h3><p>${t.short}</p></div></article>`}).join('');
+$('#featured').innerHTML = [0,5,4].map(i=>{const t=THEMES[i];return `<article class="feat" tabindex="0" data-go="research"><img src="assets/img/${t.img}.webp" alt="" loading="lazy"><div class="in"><span class="kicker">Research</span><h3>${t.title}</h3><p>${t.short}</p></div></article>`}).join('');
 
 $('#themes').innerHTML = THEMES.map((t,i)=>`
  <article class="theme ${i%2?'flip':''}">
@@ -768,7 +777,7 @@ $('#copyMail').onclick=async()=>{try{await navigator.clipboard.writeText('miracl
   const t=$('#toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)};
 
 /* ================= ROLE TYPER ================= */
-(()=>{const roles=['Membrane CO₂ capture researcher','Process modeller','Techno-economic analyst','Machine learning practitioner'];
+(()=>{const roles=['Process modeller','Carbon capture researcher','Pilot-plant builder','Techno-economic analyst','Machine learning practitioner'];
  const el=$('#roleText'); if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
  let r=0,i=roles[0].length,del=true;
  const tick=()=>{const w=roles[r]; if(del){i--; if(i<=0){del=false;r=(r+1)%roles.length}} else {i++; if(i>=roles[r].length){del=true;el.textContent=roles[r];return setTimeout(tick,2200)}}
