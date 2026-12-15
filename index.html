@@ -135,8 +135,9 @@ section.block{padding-bottom:72px}
 .badge i{width:8px;height:8px;border-radius:50%;background:var(--teal);flex:none}
 .badge.am i{background:var(--amber)}
 
-.featured{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media (max-width:900px){.featured{grid-template-columns:1fr}}
+.featured{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+@media (max-width:1100px){.featured{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.featured{grid-template-columns:1fr}}
 .feat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:border-color .2s}
 .feat:hover{border-color:var(--teal)}
 .feat img{aspect-ratio:16/9;object-fit:cover;width:100%}
@@ -577,7 +578,7 @@ const THEMES = [
    text:'My undergraduate thesis modelled an amine-based CO₂ absorption and stripping process in Aspen HYSYS, coupling mass and heat transfer to find optimal absorber pressure, solvent-to-feed ratio and separator temperature.',
    find:'<b>Key finding.</b> Optimal conditions (220 kPa, solvent-to-feed ratio of 7.0, 25 °C) reached about 100% capture, and tuning the regenerator feed temperature cut reboiler energy demand by 12 to 15%. This work is now published.',
    figs:[],links:[['Published paper','https://doi.org/10.51470/bits.2026.05.01.97']]},
-  {img:'banner-ml',title:'Machine learning for energy systems',
+  {img:'banner-ml',title:'Machine learning for energy systems',short:'An honest benchmark of ML models for offshore oil production forecasting, now accepted and in press.',
    text:'I benchmark forecasting models honestly. On the Equinor VOLVE field, I compared decline-curve analysis, XGBoost, LSTM and Prophet at 1-day and 7-day horizons, with SHAP explanations of what drives predictions. I also built ANN-driven waterflood optimisation and Python proxy models for critical oil rate.',
    find:'<b>Key finding.</b> A simple persistence baseline matched or beat complex models at short horizons, a result that guards against overstated claims for ML in production forecasting. Accepted in Archives of Advanced Engineering Science (in press).',
    figs:[['fig-volve-models','MAE and R² by model and forecast horizon'],['fig-volve-shap','SHAP summary of the XGBoost forecaster']],links:[]},
@@ -691,7 +692,7 @@ const linkChips = l=>l.map(([n,u])=>`<a class="chip" href="${u}" target="_blank"
 $('#heroSocials').innerHTML = PROFILES.map(p=>`<a href="${p.u}" ${p.k!=='mail'?'target="_blank" rel="noopener"':''} aria-label="${p.n}" title="${p.n}">${I[p.k]}</a>`).join('');
 $('#profileList').innerHTML = PROFILES.map(p=>`<a href="${p.u}" ${p.k!=='mail'?'target="_blank" rel="noopener"':''}>${I[p.k]}<span><b>${p.n}</b><small>${p.d}</small></span></a>`).join('');
 
-$('#featured').innerHTML = [0,2,6].map(i=>{const t=THEMES[i];return `<article class="feat" tabindex="0" data-go="research"><img src="assets/img/${t.img}.webp" alt="" loading="lazy" data-fb="${t.fb||''}" onerror="if(this.dataset.fb){this.src='assets/img/'+this.dataset.fb+'.webp';this.style.objectFit='contain';this.style.background='#fff';this.dataset.fb=''}" ><div class="in"><span class="kicker">Research</span><h3>${t.title}</h3><p>${t.short}</p></div></article>`}).join('');
+$('#featured').innerHTML = [0,2,5,4].map(i=>{const t=THEMES[i];return `<article class="feat" tabindex="0" data-go="research"><img src="assets/img/${t.img}.webp" alt="" loading="lazy" data-fb="${t.fb||''}" onerror="if(this.dataset.fb){this.src='assets/img/'+this.dataset.fb+'.webp';this.style.objectFit='contain';this.style.background='#fff';this.dataset.fb=''}" ><div class="in"><span class="kicker">Research</span><h3>${t.title}</h3><p>${t.short}</p></div></article>`}).join('');
 
 $('#themes').innerHTML = THEMES.map((t,i)=>`
  <article class="theme ${i%2?'flip':''}">
